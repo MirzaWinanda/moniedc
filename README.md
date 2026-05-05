@@ -4,6 +4,7 @@ Sistem web terintegrasi untuk manajemen merchant, admin, dan teknisi dengan fitu
 
 ## 📋 Daftar Isi
 
+- [Screenshots](#-screenshots)
 - [Overview](#-overview)
 - [Arsitektur Sistem](#️-arsitektur-sistem)
 - [Alur Kerja](#-alur-kerja-sistem)
@@ -14,6 +15,25 @@ Sistem web terintegrasi untuk manajemen merchant, admin, dan teknisi dengan fitu
 - [Usage](#-usage)
 - [API Endpoints](#-api-endpoints)
 - [Technical Stack](#️-technical-stack)
+
+## 📸 Screenshots
+
+### Dashboard Admin
+![Dashboard Admin](screenshots/Screenshot%202026-01-29%20120009.png)
+
+### Manajemen Merchant
+![Manajemen Merchant](screenshots/Screenshot%202026-01-29%20120133.png)
+
+### Halaman Laporan
+![Halaman Laporan](screenshots/Screenshot%202026-01-29%20120517.png)
+
+### Penugasan Teknisi
+![Penugasan Teknisi](screenshots/Screenshot%202026-01-29%20120626.png)
+
+### Dashboard Teknisi
+![Dashboard Teknisi](screenshots/Screenshot%202026-01-29%20120720.png)
+
+---
 
 ## 🎯 Overview
 
