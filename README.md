@@ -18,11 +18,11 @@ Sistem web terintegrasi untuk manajemen merchant, admin, dan teknisi dengan fitu
 
 ## 📸 Screenshots
 
-### Dashboard Admin
-![Dashboard Admin](screenshots/Screenshot%202026-01-29%20120517.png)
-
 ### Halaman Daftar User
 ![Halaman Daftar User](screenshots/Screenshot%202026-01-29%20120133.png)
+
+### Dashboard Admin
+![Dashboard Admin](screenshots/Screenshot%202026-01-29%20120517.png)
 
 ### Halaman Pelaporan Kerusakan
 ![Halaman Pelaporan Kerusakan](screenshots/Screenshot%202026-01-29%20120009.png)
