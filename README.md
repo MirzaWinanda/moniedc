@@ -19,19 +19,19 @@ Sistem web terintegrasi untuk manajemen merchant, admin, dan teknisi dengan fitu
 ## 📸 Screenshots
 
 ### Dashboard Admin
-![Dashboard Admin](screenshots/Screenshot%202026-01-29%20120009.png)
+![Dashboard Admin](screenshots/Screenshot%202026-01-29%20120517.png)
 
-### Manajemen Merchant
-![Manajemen Merchant](screenshots/Screenshot%202026-01-29%20120133.png)
+### Halaman Daftar User
+![Halaman Daftar User](screenshots/Screenshot%202026-01-29%20120133.png)
 
-### Halaman Laporan
-![Halaman Laporan](screenshots/Screenshot%202026-01-29%20120517.png)
+### Halaman Pelaporan Kerusakan
+![Halaman Pelaporan Kerusakan](screenshots/Screenshot%202026-01-29%20120009.png)
 
 ### Penugasan Teknisi
 ![Penugasan Teknisi](screenshots/Screenshot%202026-01-29%20120626.png)
 
-### Dashboard Teknisi
-![Dashboard Teknisi](screenshots/Screenshot%202026-01-29%20120720.png)
+### Dashboard Manajement Teknisi
+![Dashboard Manajement Teknisi](screenshots/Screenshot%202026-01-29%20120720.png)
 
 ---
 
